@@ -1,0 +1,201 @@
+/* ── Boot screen ── */
+#boot-screen {
+  position: fixed;
+  inset: 0;
+  background: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.8s ease;
+}
+#boot-screen.fade-out { opacity: 0; pointer-events: none; }
+
+.boot-content { text-align: center; }
+.boot-logo {
+  font-size: 3rem;
+  letter-spacing: 0.5em;
+  color: #888;
+  margin-bottom: 2rem;
+}
+.boot-bar {
+  width: 200px;
+  height: 2px;
+  background: #222;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.boot-bar-fill {
+  height: 100%;
+  background: #555;
+  width: 0%;
+  transition: width 1.5s ease;
+}
+
+/* ── Desktop ── */
+#desktop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#wallpaper {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-color: #111;
+  /* Default: dark gradient suggesting an old photo on desk */
+  background-image: radial-gradient(ellipse at 30% 40%, #1a1410 0%, #0d0d0d 60%, #080808 100%);
+  transition: background-image 1s ease;
+  z-index: 0;
+}
+
+/* ── Desktop icons ── */
+#desktop-icons {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  z-index: 10;
+}
+
+.desktop-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80px;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.desktop-icon:hover { background: rgba(255,255,255,0.08); }
+.desktop-icon.selected { background: rgba(80,120,180,0.3); }
+
+.desktop-icon .icon-img {
+  font-size: 2rem;
+  line-height: 1;
+  margin-bottom: 4px;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.8));
+}
+.desktop-icon .icon-label {
+  font-size: 0.65rem;
+  color: #ccc;
+  text-align: center;
+  text-shadow: 0 1px 3px #000;
+  word-break: break-word;
+  max-width: 72px;
+}
+
+/* ── Window layer ── */
+#window-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+}
+#window-layer > * { pointer-events: all; }
+
+/* ── Taskbar ── */
+#taskbar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  background: rgba(10,10,10,0.92);
+  border-top: 1px solid #222;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.75rem;
+  z-index: 200;
+}
+
+#taskbar-apps {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex: 1;
+}
+
+.taskbar-btn {
+  height: 26px;
+  padding: 0 10px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #aaa;
+  font-family: inherit;
+  font-size: 0.7rem;
+  cursor: pointer;
+  border-radius: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 140px;
+}
+.taskbar-btn:hover { background: #2a2a2a; color: #fff; }
+.taskbar-btn.active { background: #333; border-color: #555; color: #fff; }
+
+#taskbar-system {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.taskbar-notif {
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #7aafff;
+  animation: pulse-notif 2s ease-in-out infinite;
+}
+@keyframes pulse-notif {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+#system-clock {
+  font-size: 0.7rem;
+  color: #777;
+  letter-spacing: 0.05em;
+  min-width: 40px;
+  text-align: right;
+}
+
+/* ── Toast notifications ── */
+#toast-container {
+  position: absolute;
+  bottom: 48px;
+  right: 1rem;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+  z-index: 9000;
+}
+
+.toast {
+  background: #111;
+  border: 1px solid #333;
+  padding: 10px 14px;
+  font-size: 0.72rem;
+  color: #bbb;
+  max-width: 320px;
+  border-left: 3px solid #555;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+.toast.show { opacity: 1; transform: translateX(0); }
+.toast.toast-warning { border-left-color: #c84; color: #dba; }
+.toast.toast-system { border-left-color: #469; color: #9bc; }
+.toast .toast-title {
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

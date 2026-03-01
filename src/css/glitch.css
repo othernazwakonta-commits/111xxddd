@@ -1,0 +1,104 @@
+/* ── Glitch: Scanlines ── */
+.glitch-scanlines::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.08) 2px,
+    rgba(0,0,0,0.08) 4px
+  );
+  pointer-events: none;
+  z-index: 10000;
+  animation: scanline-scroll 8s linear infinite;
+}
+@keyframes scanline-scroll {
+  from { background-position: 0 0; }
+  to { background-position: 0 100px; }
+}
+
+/* ── Glitch: Shake ── */
+@keyframes glitch-shake {
+  0%   { transform: translate(0, 0); }
+  10%  { transform: translate(-2px, 1px); }
+  20%  { transform: translate(2px, -1px); }
+  30%  { transform: translate(-1px, 2px); }
+  40%  { transform: translate(1px, -2px); }
+  50%  { transform: translate(-3px, 0px); }
+  60%  { transform: translate(3px, 1px); }
+  70%  { transform: translate(-1px, -1px); }
+  80%  { transform: translate(1px, 2px); }
+  90%  { transform: translate(-2px, -2px); }
+  100% { transform: translate(0, 0); }
+}
+.glitch-shake { animation: glitch-shake 0.4s ease infinite; }
+
+/* ── Glitch: Color shift (CRT RGB split) ── */
+@keyframes color-shift {
+  0%   { filter: none; }
+  25%  { filter: hue-rotate(30deg) saturate(1.5); }
+  50%  { filter: none; }
+  75%  { filter: hue-rotate(-20deg) saturate(2); }
+  100% { filter: none; }
+}
+.glitch-color-shift { animation: color-shift 0.3s ease infinite; }
+
+/* ── Glitch: Corrupt text ── */
+.glitch-corrupt-text {
+  position: relative;
+  color: #999;
+}
+.glitch-corrupt-text::before {
+  content: attr(data-text);
+  position: absolute;
+  left: 2px;
+  top: 0;
+  color: #f00;
+  opacity: 0.4;
+  clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+  animation: corrupt-clip 0.5s infinite;
+}
+.glitch-corrupt-text::after {
+  content: attr(data-text);
+  position: absolute;
+  left: -2px;
+  top: 0;
+  color: #0ff;
+  opacity: 0.4;
+  clip-path: polygon(0 65%, 100% 65%, 100% 100%, 0 100%);
+  animation: corrupt-clip 0.5s infinite reverse;
+}
+@keyframes corrupt-clip {
+  0%   { clip-path: polygon(0 0, 100% 0, 100% 30%, 0 30%); }
+  33%  { clip-path: polygon(0 40%, 100% 40%, 100% 60%, 0 60%); }
+  66%  { clip-path: polygon(0 70%, 100% 70%, 100% 90%, 0 90%); }
+  100% { clip-path: polygon(0 0, 100% 0, 100% 30%, 0 30%); }
+}
+
+/* ── Glitch: Flicker ── */
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  92% { opacity: 1; }
+  93% { opacity: 0.6; }
+  94% { opacity: 1; }
+  96% { opacity: 0.8; }
+  97% { opacity: 1; }
+}
+.glitch-flicker { animation: flicker 4s ease infinite; }
+
+/* ── Glitch: BSOD overlay ── */
+#bsod-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0000aa;
+  color: #fff;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  padding: 4rem;
+  z-index: 99999;
+  display: none;
+  line-height: 1.6;
+}
+#bsod-overlay.active { display: block; }

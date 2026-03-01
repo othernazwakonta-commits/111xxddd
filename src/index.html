@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';">
+  <title>NULL</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <link rel="stylesheet" href="css/windows.css">
+  <link rel="stylesheet" href="css/apps.css">
+  <link rel="stylesheet" href="css/glitch.css">
+</head>
+<body>
+  <!-- Boot splash -->
+  <div id="boot-screen">
+    <div class="boot-content">
+      <div class="boot-logo">NULL</div>
+      <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Desktop -->
+  <div id="desktop" class="hidden">
+    <div id="wallpaper"></div>
+
+    <!-- Desktop icons -->
+    <div id="desktop-icons"></div>
+
+    <!-- Window layer -->
+    <div id="window-layer"></div>
+
+    <!-- Taskbar -->
+    <div id="taskbar">
+      <div id="taskbar-apps"></div>
+      <div id="taskbar-system">
+        <div id="notif-email" class="taskbar-notif hidden" title="Nowa wiadomość">✉</div>
+        <div id="system-clock">--:--</div>
+      </div>
+    </div>
+
+    <!-- Notification toasts -->
+    <div id="toast-container"></div>
+  </div>
+
+  <script src="js/boot.js" type="module"></script>
+</body>
+</html>

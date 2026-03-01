@@ -1,0 +1,40 @@
+{
+  "name": "null-game",
+  "version": "1.0.0",
+  "description": "Psychological horror fake-OS game",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron .",
+    "build": "electron-builder --win --x64",
+    "build:demo": "electron-builder --win --x64 --config electron-builder-demo.json"
+  },
+  "build": {
+    "appId": "com.studio.null-game",
+    "productName": "NULL",
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icons/app-icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false
+    },
+    "files": [
+      "electron/**/*",
+      "src/**/*",
+      "assets/**/*",
+      "data/**/*"
+    ]
+  },
+  "dependencies": {
+    "electron-store": "^10.0.0"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

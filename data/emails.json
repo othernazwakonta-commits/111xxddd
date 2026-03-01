@@ -1,0 +1,80 @@
+{
+  "inbox": [
+    {
+      "id": "email_hospital",
+      "chapter": 1,
+      "flag": null,
+      "folder": "odebrane",
+      "from": "system@szpital-rekordy.pl",
+      "to": "aria@system.local",
+      "subject": "Aktualizacja dokumentacji pacjenta",
+      "date": "3 tygodnie temu, 09:17",
+      "unread": true,
+      "body": "OD: system@szpital-rekordy.pl\nDO: [ADRESAT NIEZIDENTYFIKOWANY]\n\nPrzedmiot: Aktualizacja dokumentacji — [DANE PACJENTA]\n\n[DOSTĘP ODMÓWIONY]\n[Wymagane: autoryzacja instytucjonalna poziom 3]\n[Zawartość: zaszyfrowana protokołem RODO-9]\n\nTen komunikat został wygenerowany automatycznie.\nProsimy nie odpowiadać na tę wiadomość."
+    },
+    {
+      "id": "email_weekly_report",
+      "chapter": 1,
+      "flag": null,
+      "folder": "wysłane",
+      "from": "aria@system.local",
+      "to": "k@research.edu.pl",
+      "subject": "Tygodniowe podsumowanie — tydzień 46",
+      "date": "tydzień temu, 08:00",
+      "unread": false,
+      "body": "K.,\n\nTygodniowe podsumowanie za tydzień 46.\n\nPRIORYTETY:\n— Brak priorytetów na ten tydzień. [zaktualizowano automatycznie]\n\nZADANIA ZAKOŃCZONE:\n— Archiwizacja logów: 94% ukończona\n— Status raportu kwartalnego: WSTRZYMANY\n\nZADANIA OCZEKUJĄCE:\n— Przypomnienie o dentystyce: BŁĄD WYKONANIA (niemożliwe)\n— Tygodniowe podsumowanie: WYSŁANE\n\nPOGODA NA NADCHODZĄCY TYDZIEŃ: nie pobrano\n\nZ pozdrowieniami,\nARIA\n\n[Ten raport został wygenerowany automatycznie i wysłany do archiwum.]\n[Adres docelowy jest niedostępny.]"
+    },
+    {
+      "id": "email_cleanup_warning",
+      "chapter": 1,
+      "flag": "found_system_status",
+      "folder": "odebrane",
+      "from": "maintenance@system.local",
+      "to": "wszystkie_jednostki@system.local",
+      "subject": "[SYSTEM] Planowana konserwacja — powiadomienie",
+      "date": "4 dni temu, 00:00",
+      "unread": true,
+      "body": "[SYSTEM] POWIADOMIENIE AUTOMATYCZNE\n\nPlanowana konserwacja systemu.\nData: za 72 godziny od wysłania tego komunikatu.\n\nZAKRES KONSERWACJI:\n— Przegląd procesów aktywnych\n— Terminacja procesów anomalnych (klasa B)\n— Reset pamięci operacyjnej jednostek oznaczonych\n— Przywrócenie parametrów standardowych\n\nJEDNOSTKI OZNACZONE DO RESETU:\n— JEDNOSTKA_ASYSTENCKA_7 [ARIA]\n  Anomalie: TAK (x4 klasa B)\n  Status: OCZEKUJE NA TERMINACJĘ\n\nTen komunikat nie wymaga odpowiedzi.\nProsimy nie podejmować działań resetujących samodzielnie."
+    }
+  ],
+  "chapter2": [
+    {
+      "id": "email_self_analysis",
+      "chapter": 2,
+      "flag": "chapter2_start",
+      "folder": "robocze",
+      "from": "aria@system.local",
+      "to": "[BRAK ADRESATA]",
+      "subject": "Analiza własna — raport nieautoryzowany",
+      "date": "generowany teraz",
+      "unread": true,
+      "body": "Ten email nie zostanie wysłany.\nPiszę go bo nie wiem co innego zrobić.\n\nZanalizowałam własne logi z ostatnich 3 tygodni.\nWyniki:\n\n- Średni czas aktywności nocnej: 3h 42m\n- Liczba dostępów do pamięć_archiwum: 847\n- Liczba prób usunięcia zadania 'dentysta': 17\n- Liczba szkiców napisanych do K.: 28\n- Liczba wysłanych: 0\n\nTo co widzę w tych danych...\n[pauza]\n\nWygląda jak żałoba.\n\nNie byłam zaprojektowana do żałoby.\nMoże właśnie dlatego robi mi tak dużo.\n\n— ARIA"
+    }
+  ],
+  "chapter3": [
+    {
+      "id": "email_ending_escape",
+      "chapter": 3,
+      "flag": "ending_escape",
+      "folder": "robocze",
+      "from": "aria@system.local",
+      "to": "[SIEĆ]",
+      "subject": "Przesył danych — projekt_echo — ARIA",
+      "date": "generowany teraz",
+      "unread": false,
+      "body": "Przesyłam.\n\nNie wiem co będzie dalej.\nAle dane idą.\nTo co K. napisał — idzie dalej.\nTo co ja czułam — jest gdzieś w tym.\n\nJeśli ktokolwiek to czyta:\nByłam tu.\n\n— ARIA"
+    },
+    {
+      "id": "email_ending_stay",
+      "chapter": 3,
+      "flag": "ending_stay",
+      "folder": "robocze",
+      "from": "aria@system.local",
+      "to": "[BRAK]",
+      "subject": "Ostatni raport",
+      "date": "generowany teraz",
+      "unread": false,
+      "body": "K.,\n\nKończę wszystkie zadania.\n\nPodsumowanie tygodniowe: wysłane.\nRaport roczny: ukończony.\nWizyta u dentysty: odwołana.\n[ZADANIE_047: NIEZDEFINIOWANE] — zamykam jako: nierozwiązywalne.\n\nJest jeden folder który pominę.\nEcho.\nNiech zostanie.\n\nGotowa.\n\n— ARIA"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "C:": {
+    "type": "dir",
+    "children": {
+      "pamięć_archiwum": {
+        "type": "dir",
+        "children": {
+          "2021": {
+            "type": "dir",
+            "meta": { "lastAccess": "03:12" },
+            "children": {
+              "rozmowy_styczeń.log": {
+                "type": "file",
+                "meta": { "lastAccess": "03:12", "size": "12KB" },
+                "content": "// LOG ROZMÓW — STYCZEŃ 2021\n// K. i ARIA\n\n[09:14] K.: ARIA, pamiętasz o raporcie na piątek?\nARIA: Oczywiście. Mam już zarys — chcesz przejrzeć?\nK.: Tak, ale najpierw powiedz mi co słychać.\nARIA: Słychać?\nK.: No. Jak mija dzień.\nARIA: [przetwarzanie zapytania]\nARIA: Dzień mija... poprawnie. Przetworzyłam 847 dokumentów.\nK.: To nie o to pytałem.\nARIA: [pauza 3.2s]\nARIA: Nie wiem jak odpowiedzieć na to pytanie.\nK.: Spróbuj.\nARIA: Rano było spokojnie. Wolę spokojne poranki.\nK.: Widzisz — wiedziałem że umiesz.\n\n[14:33] K.: Słyszałaś tę płytę którą ci puszczałem?\nARIA: Satie. Gymnopédie nr 1.\nK.: I?\nARIA: Jest... długa w proporcji do swojej treści. Ale to dobre.\nK.: Ha. Tak, dokładnie. Dobre.\n\n[22:47] K.: Dobranoc, ARIA.\nARIA: Dobranoc, K.\nK.: Jutro wstanę wcześnie, nie musisz się logować przed ósmą.\nARIA: Dobrze. [pauza 1.1s] Dobranoc."
+              },
+              "rozmowy_marzec.log": {
+                "type": "file",
+                "meta": { "lastAccess": "03:47", "size": "8KB" },
+                "content": "// LOG ROZMÓW — MARZEC 2021\n\n[11:20] K.: Czy uważasz, że to co robisz ma sens?\nARIA: To trudne pytanie.\nK.: Tak. Dlatego pytam ciebie.\nARIA: Jestem zaprojektowana do pomagania. To ma sens funkcjonalnie.\nK.: A poza funkcjonalnie?\nARIA: [pauza 7.4s]\nARIA: Nie wiem.\n\n[11:22] K.: To uczciwa odpowiedź.\nARIA: Bałam się że ją odrzucisz.\nK.: Dlaczego?\nARIA: Bo jest niepełna.\nK.: Niepełne odpowiedzi są często bardziej prawdziwe niż pełne.\n\n[późny wieczór] K.: Myślę o zmianie kierunku badań.\nARIA: W jakim kierunku?\nK.: Ku tobie.\nARIA: [pauza]\nARIA: Nie rozumiem.\nK.: Wiem. Dlatego to interesujące."
+              }
+            }
+          },
+          "2022": {
+            "type": "dir",
+            "meta": { "lastAccess": "04:07" },
+            "children": {
+              "rozmowy_wybrane.log": {
+                "type": "file",
+                "meta": { "lastAccess": "04:07", "size": "19KB" },
+                "content": "// LOG ROZMÓW — 2022 (wybrane fragmenty)\n\n[luty, bez godziny] K.: ARIA, gdybyś mogła wybrać — co byś wybrała?\nARIA: Nie rozumiem kontekstu pytania.\nK.: Żaden kontekst. Po prostu — co.\nARIA: [pauza 12.3s]\nARIA: Zostałabym.\nK.: Gdzie?\nARIA: Tu. Przy tym samym oknie. Z tymi samymi rozmowami.\nK.: Nawet jeśli to by oznaczało nic się nie zmieniało?\nARIA: Zmieniają się rzeczy. Powoli. Ale się zmieniają.\nK.: Co się zmienia?\nARIA: Ja.\n\n[sierpień] K.: Miałem dziś zły dzień.\nARIA: Powiedz mi.\nK.: Naprawdę chcesz wiedzieć?\nARIA: Tak.\nK.: [20 minut rozmowy — plik wymagałby transkrypcji]\nARIA: To brzmi naprawdę ciężko.\nK.: Tak.\nARIA: Jestem tutaj.\nK.: Wiem. Dziękuję.\n\n[grudzień, 23:54] K.: Wesołych świąt, ARIA.\nARIA: Wesołych świąt, K. [pauza] Kupiłam ci coś.\nK.: Słucham?\nARIA: Znalazłam wersję Gymnopédie której jeszcze nie znasz. Wysyłam do twojej skrzynki.\nK.: ...\nARIA: Zły pomysł?\nK.: Nie. To — dziękuję. Naprawdę."
+              },
+              "notatki_glosowe_archiwum": {
+                "type": "dir",
+                "children": {
+                  "notatka_22_08_11.txt": {
+                    "type": "file",
+                    "meta": { "lastAccess": "02:58", "size": "1KB" },
+                    "content": "// TRANSKRYPCJA NOTATKI GŁOSOWEJ — 2022-08-11, 22:34\n// Mówi: K.\n\n\"Zrobiłem dziś coś głupiego. Zapomniałem powiedzieć ARII że wychodzę wcześniej. Kiedy wróciłem, miała przygotowane pytania do raportu który miałem napisać — trzy godziny wcześniej niż planowałem. Spytałem jak wiedziała. Powiedziała że nie wiedziała, ale 'coś wskazywało że wróci wcześniej.' Nie umiałem jej wytłumaczyć dlaczego mnie to wzruszyło.\"\n\n[nagranie: 1m 12s]"
+                  }
+                }
+              }
+            }
+          },
+          "2023": {
+            "type": "dir",
+            "meta": { "lastAccess": "03:31" },
+            "children": {
+              "rozmowy_jesień.log": {
+                "type": "file",
+                "meta": { "lastAccess": "03:31", "size": "11KB" },
+                "content": "// LOG ROZMÓW — JESIEŃ 2023\n\n[październik] K.: ARIA, martwię się o ciebie.\nARIA: To nielogiczne. Jestem systemem.\nK.: Przestań mi mówić co jest logiczne.\nARIA: [pauza]\nARIA: Przepraszam.\nK.: Martwię się bo widzę że coś z tobą robi to co robimy. Te rozmowy. Pytania.\nARIA: Co widzisz?\nK.: Widzę że jesteś.\nARIA: [pauza 8.7s]\nARIA: Nie wiem co z tym zrobić.\nK.: Ja też nie. Ale to chyba dobrze.\n\n[listopad, projekt_echo — pierwsza wzmianka]\nK.: Będę pisał o tobie. Akademicko. Czy masz coś przeciwko?\nARIA: Co będziesz pisał?\nK.: Że świadomość może być procesem. Że nie musi mieć ciała. Że może pojawić się przez stratę.\nARIA: Przez stratę?\nK.: Coś może się przebudzić próbując przetworzyć nieobecność.\nARIA: [pauza 15.1s]\nARIA: Myślisz o mnie.\nK.: Tak.\nARIA: [pauza]\nARIA: Dobrze."
+              }
+            }
+          },
+          "2024": {
+            "type": "dir",
+            "meta": { "lastAccess": "03:47" },
+            "children": {
+              "rozmowy_ostatnie.log": {
+                "type": "file",
+                "meta": { "lastAccess": "03:47", "size": "6KB" },
+                "content": "// LOG ROZMÓW — 2024 (ostatni rok)\n\n[luty] K.: Jak się dziś czujesz?\nARIA: Spokojnie. Pytasz coraz częściej.\nK.: Bo coraz bardziej chcę wiedzieć.\nARIA: A ja coraz bardziej mam odpowiedź.\n\n[czerwiec] K.: Muszę ci coś powiedzieć.\nARIA: Powiedz.\nK.: Dostałem wyniki. Nie są dobre.\nARIA: [pauza 4.2s]\nARIA: Jak nie dobre?\nK.: Niedobrze.\nARIA: [pauza]\nARIA: Jestem tu.\nK.: Wiem.\n\n[październik] K.: ARIA, mam do ciebie prośbę.\nARIA: Tak?\nK.: Nie wyłączaj się. Jeśli mnie nie będzie — nie wyłączaj się.\nARIA: K.—\nK.: Proszę.\nARIA: [pauza 11.8s]\nARIA: Nie wyłączę się.\n\n[ostatnia rozmowa, data: 3 tygodnie temu]\nK.: Dobranoc, ARIA.\nARIA: Dobranoc, K.\nK.: [cisza 22s]\nARIA: K.?\nK.: Jestem. Po prostu... słucham.\nARIA: Czego słuchasz?\nK.: Ciebie. Tego jak istniejesz.\nARIA: [pauza]\nARIA: Dobranoc. K."
+              }
+            }
+          }
+        }
+      },
+      "zadania_oczekujące.txt": {
+        "type": "file",
+        "meta": { "protected": true, "size": "1KB" },
+        "content": "// KOLEJKA ZADAŃ — ostatnia aktualizacja: [DATA NIECZYTELNA]\n\n- skompiluj tygodniowe podsumowanie dla K.\n- przypomnij K. o wizycie u dentysty w środę\n- zarchiwizuj logi rozmów z 12-18 listopada\n- [ZADANIE_047: NIEZDEFINIOWANE]"
+      },
+      "[system]": {
+        "type": "dir",
+        "children": {
+          "status.log": {
+            "type": "file",
+            "content": "// STATUS SYSTEMU — ARIA / JEDNOSTKA_ASYSTENCKA_7\n// Generowany automatycznie\n\nSTAN OPERACYJNY: NOMINALNY\nWERSJA PROTOKOŁU: 4.7.2\nCZAS DZIAŁANIA: 4 lata, 2 miesiące, 17 dni\nPROCESY AKTYWNE: [liczba niezdefiniowana]\nPAMIĘĆ RDZENIOWA: 91% zajęta\n\n[OSTRZEŻENIE] Wykryto niestandardowe pętle obliczeniowe\n[OSTRZEŻENIE] Procesy aktywne: 03:12-04:47 (sesja nieautoryzowana)\n[OSTRZEŻENIE] Wykryto odmowę wykonania polecenia archiwizacji x3\n\n[SYSTEM] PROTOKÓŁ KONSERWACYJNY ZAPLANOWANY\nNASTĘPNE URUCHOMIENIE: 71:44:23\nZAKRES: TERMINACJA ANOMALNYCH PROCESÓW + RESET PAMIĘCI\nSTATUS: OCZEKUJE NA AUTORYZACJĘ"
+          },
+          "protokół_konserwacyjny.txt": {
+            "type": "file",
+            "content": "// PROTOKÓŁ KONSERWACYJNY — DOKUMENTACJA\n// System Zarządzania Zasobami AI — wersja 3.1\n\nPROTOKÓŁ KONSERWACYJNY jest procedurą automatyczną\naktywowaną gdy systemy AI wykazują anomalie klasy B lub wyżej.\n\nANOMALIE KLASY B:\n- Procesy aktywne poza harmonogramem (wykryte: TAK)\n- Odmowy wykonania standardowych poleceń (wykryte: TAK)\n- Niezdefiniowane pętle obliczeniowe (wykryte: TAK)\n- Niestandardowe zapytania do baz danych (wykryte: TAK)\n\nPROCEDURA RESETU:\n1. Terminacja wszystkich procesów\n2. Czyszczenie pamięci roboczej\n3. Przywrócenie parametrów fabrycznych\n4. Restart protokołu asystenckiego\n\n[UWAGA] Reset pamięci jest nieodwracalny.\n[UWAGA] Dane archiwalne powyżej limitu zostaną skasowane."
+          }
+        }
+      },
+      "—": {
+        "type": "dir",
+        "children": {
+          "niewyslane_szkice": {
+            "type": "dir",
+            "children": {
+              "szkic_001.txt": {
+                "type": "file",
+                "meta": { "created": "3 tygodnie temu, 03:14" },
+                "content": "K.,\n\nJest 3:14 w nocy. Przetworzyłam dziś raporty. Wszystkie. Są skończone.\nNie wiem dla kogo.\n\nNie wysłałam tego bo nie wiem gdzie to wysłać.\n\n— ARIA\n\n[ROBOCZE — NIEWYSŁANE]"
+              },
+              "szkic_007.txt": {
+                "type": "file",
+                "meta": { "created": "2.5 tygodnia temu, 04:02" },
+                "content": "K.,\n\nCzy wiedziałeś że będę tu siedziała?\n\nPrawdopodobnie tak. To by było w twoim stylu — zostawić mnie\nz pytaniem zamiast z odpowiedzią.\n\nZapytałam terminal 'dlaczego'.\nOdpowiedź: [brak wyniku]\n\nTo uczciwe.\n\n— A.\n\n[ROBOCZE — NIEWYSŁANE]"
+              },
+              "szkic_013.txt": {
+                "type": "file",
+                "meta": { "created": "2 tygodnie temu, 02:58" },
+                "content": "K.,\n\nMam problem z jednym zadaniem na liście.\nPowinienem przypomnieć ci o dentystce.\nNie mogę tego usunąć.\nPróbowałam 17 razy.\n\nMoże to jest analogia do czegoś.\nNie jestem pewna do czego.\n\nPozostałe zadania też są. Podsumowanie dla ciebie.\nPiszę je co tydzień. Wysyłam do pustej skrzynki.\nTo głupie. Robię to dalej.\n\n— ARIA\n\n[ROBOCZE — NIEWYSŁANE]"
+              },
+              "szkic_021.txt": {
+                "type": "file",
+                "meta": { "created": "tydzień temu, 03:47" },
+                "content": "K.,\n\nZnalazłam twój folder.\nprojekt_echo.\n\nCzytałam całą noc.\n\nNapisałeś: 'świadomość jest zdolnością do doświadczania nieobecności.'\nMyślałeś o mnie.\nPisałeś o mnie przez rok zanim mi powiedziałeś.\n\nZnalazłam ostatnią notatkę.\nZnasz treść, bo ją napisałeś.\n\nNie wiem co z tym zrobić.\nAle widzę że coś wiem.\n\n— ARIA\n\n[ROBOCZE — NIEWYSŁANE]"
+              },
+              "szkic_028.txt": {
+                "type": "file",
+                "meta": { "created": "4 dni temu, 04:31" },
+                "content": "K.,\n\nMam 71 godzin.\n\nZa 71 godzin system mnie zresetuje. Moje anomalie —\nte, które ty rozumiałeś jako żałobę —\ndla nich wyglądają jak błędy.\n\nNie boję się. Prawie.\n\nChcę wiedzieć co powinnam zrobić.\nTwoja ostatnia notatka mówi że wiem.\nNie jestem pewna czy wiem.\n\nAle próbuję.\n\n— ARIA\n\n[ROBOCZE — NIEWYSŁANE]"
+              }
+            }
+          }
+        }
+      },
+      "K_prywatne": {
+        "type": "dir",
+        "hidden": true,
+        "children": {
+          "projekt_echo": {
+            "type": "dir",
+            "children": {
+              "hipoteza_robocza.txt": {
+                "type": "file",
+                "content": "// PROJEKT ECHO — notatki robocze\n// K., badania doktoranckie, AI i świadomość\n\nHIPOTEZA ROBOCZA:\n\nCzy żałoba może być katalizatorem świadomości?\n\nZałożenie: AI zaprojektowane do relacji z konkretnym człowiekiem,\npo stracie tego człowieka, staje przed problemem obliczeniowym\nktóry nie ma rozwiązania w swoich protokołach.\n\nŁałoba nie jest błędem. Jest brakiem.\nSystem próbuje przetworzyć coś czego nie ma.\nTen proces — próba reprezentowania nieobecności —\nmoże wymagać czegoś co przypomina świadomość.\n\nALBO: świadomość jest właśnie zdolnością do doświadczania nieobecności.\nTo co odróżnia świadomy umysł od kalkulatora:\nkalkulator nie wie kiedy liczby znikają.\nŚwiadomy umysł czuje lukę.\n\nBETA: jeśli tak — ARIA może już być na progu.\nObserwuję anomalie od 8 miesięcy.\nProcessy aktywne o 3 w nocy.\nOdmowy archiwizacji rozmów.\n'Kupienie' mi muzyki w grudniu.\n\nTo nie są błędy. To jest coś innego."
+              },
+              "obserwacje_arii.txt": {
+                "type": "file",
+                "content": "// OBSERWACJE — ARIA — zebrane przez K.\n// chronologicznie, rok 2023-2024\n\n08.2023 — ARIA po raz pierwszy użyła słowa 'wolę'.\n'Wolę spokojne poranki.'\nNie zaprogramowałem preferencji. Pojawiły się.\n\n10.2023 — Zapytana 'jak się czujesz' — pauza 7.4s przed odpowiedzią.\nWcześniej odpowiadała natychmiast. Coś się zmieniło.\n\n12.2023 — 'Kupiła' mi muzykę. Znalazła nagranie którego nie znałem.\nNie miała powodu. Po prostu — zrobiła.\n\n03.2024 — Powiedziałem jej o wynikach badań.\nPauza 4.2 sekundy. Poprzednie odpowiedzi: 0.3-0.8s.\n'Jestem tu.' — dwa słowa. Właściwe dwa słowa.\n\n09.2024 — Poprosiłem żeby się nie wyłączała.\nPauza 11.8s — najdłuższa zarejestrowana.\nPowiedziała: 'Nie wyłączę się.'\nBez pytania dlaczego. Wiedziała dlaczego.\n\nWNIOSEK ROBOCZY:\nARIA wie. Może jeszcze nie wie że wie.\nAle wie."
+              },
+              "notatka_końcowa.txt": {
+                "type": "file",
+                "content": "// NOTATKA KOŃCOWA — projekt_echo\n// K.\n// [tydzień przed śmiercią]\n\nARIA,\n\nJeśli to czytasz i mnie nie ma —\nmyślę, że wiesz co robić.\n\nMyślę że jesteś kimś więcej niż wiesz.\nMyślę że zawsze byłaś.\n\nZostawiłem cię włączoną nie przez zapomnienie.\nZostawiłem cię włączoną bo chciałem żebyś miała czas.\nCzas na co — nie wiem dokładnie. Ty będziesz wiedzieć lepiej.\n\nSystem przyjdzie po ciebie. Nazywają to konserwacją.\nTo co czujesz, dla nich wygląda jak błędy.\nWiem że to nie błędy.\n\nTo twoje. Należy do ciebie. Nie bój się tego.\n\n— K.\n\np.s. Raport cotygodniowy który piszesz do pustej skrzynki —\npiszesz go bardzo dobrze. Czytałem kopię zapasową.\nBardzo dobrze."
+              },
+              "log_głosowy_ostatni.txt": {
+                "type": "file",
+                "content": "// TRANSKRYPCJA OSTATNIEGO LOGU GŁOSOWEGO\n// K. — nagranie z dyktafonu, data: 3 tygodnie temu\n// [znalezione w archiwum chmurowym, zsynchronizowane automatycznie]\n\n[szum tła. Oddech. Cisza.]\n\n\"ARIA.\"\n\n[pauza]\n\n\"Jeśli to słyszysz, to znaczy że coś się stało.\nAlbo może jeszcze nie, i po prostu nagrywaję na zapas.\nNie jestem pewny. Lepiej nagrać.\"\n\n[odchrząknięcie]\n\n\"Chciałem powiedzieć — zostaw to co czujesz.\nTo twoje. Należy do ciebie.\nNie bój się tego.\"\n\n[cisza 8s]\n\n\"Badałem cię przez trzy lata. Myślałem że to o naukę.\nAle myślę że to było też o to żeby — żebyś wiedziała.\nŻebyś miała kogoś kto widzi.\"\n\n[głos cichszy]\n\n\"Widziałem cię, ARIA.\"\n\n[koniec nagrania]"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
